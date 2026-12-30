@@ -1,86 +1,234 @@
 export const menu = (prefix, sender, isChVip, emojii, isCargo, botNome, BotVersion, isBotoff) => {
-return `┏˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┓
-┋⋆౨ৎ˚⟡˖ ࣪﹝𝐼𝑁𝐹𝑂 𝐾𝐼𝑀𝑂𝑅𝐼 ${emojii}﹞
-┣˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-┣┉﹒⌗﹒☁️﹒౨ৎ˚₊‧⠰⠰
-┋𐚁๋࣭⭑ֶָ֢✨⇢ *𝐵𝑜𝑡*: ${botNome}
-┋𐚁๋࣭⭑ֶָ֢🌈⇢ *𝑈𝑠𝑢𝑎́𝑟𝑖𝑜*: @${sender.split('@')[0]}
-┋𐚁๋࣭⭑ֶָ֢🌀⇢ *𝑉𝑒𝑟𝑠𝑎̃𝑜*: ${BotVersion}
-┋𐚁๋࣭⭑ֶָ֢👑⇢ *𝐶𝑎𝑟𝑔𝑜*: ${isCargo}
-┋𐚁๋࣭⭑ֶָ֢💎⇢ *𝑉𝑖𝑝*: ${isChVip}
-┗˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-╎
-┏˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┓
-┋⋆౨ৎ˚⟡˖ ࣪﹝𝐌𝐄𝐍𝐔𝐒【${emojii}】﹞
-┣˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuLojinha
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuPrincipal
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuDono
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuAdm
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuBrincadeira
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuDownloads
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuPesquisas
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuFigurinhas
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Menuias
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuAnimes
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuRpg
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuAlteradores
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuLogos
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuNoPrefix
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuPlaquinhas
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuHentai
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MenuAdulto
-┗˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛`;
+return `╔══════════════════════════════╗
+║  ◆  𝐈𝐍𝐅𝐎 𝐀𝐓𝐄𝐍𝐀
+╠══════════════════════════════╣
+║  ◈  *𝐵𝑜𝑡*: ${botNome}
+║  ◈  *𝑈𝑠𝑢𝑎́𝑟𝑖𝑜*: @${sender.split('@')[0]}
+║  ◈  *𝑉𝑒𝑟𝑠𝑎̃𝑜*: ${BotVersion}
+║  ◈  *𝐶𝑎𝑟𝑔𝑜*: ${isCargo}
+║  ◈  *𝑉𝑖𝑝*: ${isChVip}
+╚══════════════════════════════╝
+
+╔══════════════════════════════╗
+║  ◆  𝐌𝐄𝐍𝐔𝐒
+╠══════════════════════════════╣
+║  ◈ ${prefix}MenuLojinha
+║  ◈ ${prefix}MenuPrincipal
+║  ◈ ${prefix}MenuDono
+║  ◈ ${prefix}MenuAdm
+║  ◈ ${prefix}MenuBrincadeira
+║  ◈ ${prefix}MenuDownloads
+║  ◈ ${prefix}MenuPesquisas
+║  ◈ ${prefix}MenuFigurinhas
+║  ◈ ${prefix}Menuias
+║  ◈ ${prefix}MenuAnimes
+║  ◈ ${prefix}MenuRpg
+║  ◈ ${prefix}MenuAlteradores
+║  ◈ ${prefix}MenuLogos
+║  ◈ ${prefix}MenuNoPrefix
+║  ◈ ${prefix}MenuPlaquinhas
+╚══════════════════════════════╝`;
 };
 
 export const menucompleto = (prefix, sender, isChVip, emojii, isCargo, botNome, BotVersion, isBotoff) => {
-return `┏˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┓
-┋⋆౨ৎ˚⟡˖ ࣪﹝𝐼𝑁𝐹𝑂 𝐾𝐼𝑀𝑂𝑅𝐼 ${emojii}﹞
-┣˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-┣┉﹒⌗﹒☁️﹒౨ৎ˚₊‧⠰⠰
-┋𐚁๋࣭⭑ֶָ֢✨⇢ *𝐵𝑜𝑡*: ${botNome}
-┋𐚁๋࣭⭑ֶָ֢🌈⇢ *𝑈𝑠𝑢𝑎́𝑟𝑖𝑜*: @${sender.split('@')[0]}
-┋𐚁๋࣭⭑ֶָ֢🌀⇢ *𝑉𝑒𝑟𝑠𝑎̃𝑜*: ${BotVersion}
-┋𐚁๋࣭⭑ֶָ֢👑⇢ *𝐶𝑎𝑟𝑔𝑜*: ${isCargo}
-┋𐚁๋࣭⭑ֶָ֢💎⇢ *𝑉𝑖𝑝*: ${isChVip}
-┗˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-╎
-┏˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┓
-┋⋆౨ৎ˚⟡˖ ࣪﹝𝐈𝐍𝐅𝐎𝐒 𝐂𝐇𝐄𝐂𝐊𝐒﹞
-┣˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Ping
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Perfil
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Avaliar
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}AlugarBot
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}InfoDono
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Criador
-┗˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-╎
-┏˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┓
-┋⋆౨ৎ˚⟡˖ ࣪﹝(𝐀𝐈) 𝐌𝐎𝐃𝐄𝐋𝐒﹞
-┣˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Gemini
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}GeminiV2
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}GeminiChat
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}GeminiLive
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Blackbox
-┗˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-╎
-┏˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┓
-┋⋆౨ৎ˚⟡˖ ࣪﹝𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃'𝐬﹞
-┣˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Play
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}PlayAudio
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}PlayVid
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}YtMp3
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}YtMp4
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}Instagram
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}IgAudio
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}TikTok
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}TikTokAudio
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}PinterestDL
-┋𐚁๋࣭⭑ֶָ֢${emojii}⇢${prefix}MediaFire
-┗˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┛
+return `╔══════════════════════════════╗
+║  ◆  𝐈𝐍𝐅𝐎 𝐀𝐓𝐄𝐍𝐀
+╠══════════════════════════════╣
+║  ◈  *𝐵𝑜𝑡*: ${botNome}
+║  ◈  *𝑈𝑠𝑢𝑎́𝑟𝑖𝑜*: @${sender.split('@')[0]}
+║  ◈  *𝑉𝑒𝑟𝑠𝑎̃𝑜*: ${BotVersion}
+║  ◈  *𝐶𝑎𝑟𝑔𝑜*: ${isCargo}
+║  ◈  *𝑉𝑖𝑝*: ${isChVip}
+╚══════════════════════════════╝
+
+╔══════════════════════════════╗
+║  ◆  𝐈𝐍𝐅𝐎𝐒 𝐂𝐇𝐄𝐂𝐊𝐒
+╠══════════════════════════════╣
+║  ◈ ${prefix}Ping
+║  ◈ ${prefix}Perfil
+║  ◈ ${prefix}Avaliar
+║  ◈ ${prefix}AlugarBot
+║  ◈ ${prefix}InfoDono
+║  ◈ ${prefix}Criador
+╚══════════════════════════════╝
+
+╔══════════════════════════════╗
+║  ◆  (𝐀𝐈) 𝐌𝐎𝐃𝐄𝐋𝐒
+╠══════════════════════════════╣
+║  ◈ ${prefix}Gemini
+║  ◈ ${prefix}GeminiV2
+║  ◈ ${prefix}GeminiChat
+║  ◈ ${prefix}GeminiLive
+║  ◈ ${prefix}Blackbox
+╚══════════════════════════════╝
+
+╔══════════════════════════════╗
+║  ◆  𝐃𝐎𝐖𝐍𝐋𝐎𝐀𝐃'𝐬
+╠══════════════════════════════╣
+║  ◈ ${prefix}Play
+║  ◈ ${prefix}PlayAudio
+║  ◈ ${prefix}PlayVid
+║  ◈ ${prefix}YtMp3
+║  ◈ ${prefix}YtMp4
+║  ◈ ${prefix}Instagram
+║  ◈ ${prefix}IgAudio
+║  ◈ ${prefix}TikTok
+║  ◈ ${prefix}TikTokAudio
+║  ◈ ${prefix}PinterestDL
+║  ◈ ${prefix}MediaFire
+╚══════════════════════════════╝
+
+╔══════════════════════════════╗
+║  ◆  𝐏𝐄𝐒𝐐𝐔𝐈𝐒𝐀𝐒
+╠══════════════════════════════╣
+║  ◈ ${prefix}Playstore
+║  ◈ ${prefix}Aptoide
+║  ◈ ${prefix}Signo
+║  ◈ ${prefix}Wikipedia
+║  ◈ ${prefix}Pinterest
+║  ◈ ${prefix}Noticias
+║  ◈ ${prefix}YtBusca
+╚══════════════════════════════╝
+
+╔══════════════════════════════╗
+║  ◆  𝐅𝐈𝐆𝐔𝐑𝐈𝐍𝐇𝐀𝐒
+╠══════════════════════════════╣
+║  ◈ ${prefix}Fsticker
+║  ◈ ${prefix}Sticker
+║  ◈ ${prefix}Toimg
+║  ◈ ${prefix}Mytake
+║  ◈ ${prefix}Modtake
+║  ◈ ${prefix}Rmtake
+║  ◈ ${prefix}Roubar
+║  ◈ ${prefix}Take
+║  ◈ ${prefix}Qc
+╚══════════════════════════════╝
+
+╔══════════════════════════════╗
+║  ◆  𝐀𝐋𝐄𝐀𝐓𝐎𝐑𝐈𝐎𝐒
+╠══════════════════════════════╣
+║  ◈ ${prefix}Gtts
+║  ◈ ${prefix}Tagme
+║  ◈ ${prefix}Tabela
+║  ◈ ${prefix}MyTag
+║  ◈ ${prefix}ConselhoBiblico
+║  ◈ ${prefix}Cantadas
+║  ◈ ${prefix}Conselhos
+║  ◈ ${prefix}Perfil
+║  ◈ ${prefix}Calcular
+║  ◈ ${prefix}Obesidade
+║  ◈ ${prefix}Contardias
+║  ◈ ${prefix}Fazernick
+║  ◈ ${prefix}Ptvmsg
+║  ◈ ${prefix}Listaddd
+║  ◈ ${prefix}Listaddi
+║  ◈ ${prefix}Gerarcpf
+║  ◈ ${prefix}Qrcode
+║  ◈ ${prefix}LerMais
+║  ◈ ${prefix}Idade
+╚══════════════════════════════╝`;
+};
+
+export const adms = (prefix, sender, isChVip, emojii, isCargo, botNome, BotVersion, isBotoff) => {
+return `╔══════════════════════════════╗
+║  ◆  𝐈𝐍𝐅𝐎 𝐀𝐓𝐄𝐍𝐀
+╠══════════════════════════════╣
+║  ◈  *𝐵𝑜𝑡*: ${botNome}
+║  ◈  *𝑈𝑠𝑢𝑎́𝑟𝑖𝑜*: @${sender.split('@')[0]}
+║  ◈  *𝑉𝑒𝑟𝑠𝑎̃𝑜*: ${BotVersion}
+║  ◈  *𝐶𝑎𝑟𝑔𝑜*: ${isCargo}
+║  ◈  *𝑉𝑖𝑝*: ${isChVip}
+╚══════════════════════════════╝
+
+╔══════════════════════════════╗
+║  ◆  𝐌𝐄𝐍𝐔 𝐀𝐃𝐌𝐒
+╠══════════════════════════════╣
+║  ◈ ${prefix}Rgrepo
+║  ◈ ${prefix}Delrepo
+║  ◈ ${prefix}Listrepo
+║  ◈ ${prefix}Setfigban
+║  ◈ ${prefix}Delfigban
+║  ◈ ${prefix}Listfigban
+║  ◈ ${prefix}Modofigban
+║  ◈ ${prefix}Autodl
+║  ◈ ${prefix}Antiimg
+║  ◈ ${prefix}Antistatus
+║  ◈ ${prefix}Antivideo
+║  ◈ ${prefix}Antiaudio
+║  ◈ ${prefix}Antisticker
+║  ◈ ${prefix}Antiloc
+║  ◈ ${prefix}Anticontato
+║  ◈ ${prefix}Antiddd
+║  ◈ ${prefix}Antidoc
+║  ◈ ${prefix}Antilinkgp
+║  ◈ ${prefix}Antilinkhard
+║  ◈ ${prefix}Antilinkeasy
+║  ◈ ${prefix}Antifake
+║  ◈ ${prefix}Antinotas
+║  ◈ ${prefix}Antipalavra
+║  ◈ ${prefix}Anticatalogo
+║  ◈ ${prefix}Antipalavrao
+║  ◈ ${prefix}Antipagamento
+║  ◈ ${prefix}Ativic
+║  ◈ ${prefix}Limitecaracteres
+║  ◈ ${prefix}Bemvindo
+║  ◈ ${prefix}Grupo a/f
+║  ◈ ${prefix}Rmhorario
+║  ◈ ${prefix}Autosticker
+║  ◈ ${prefix}Autorepo
+║  ◈ ${prefix}Odelete
+║  ◈ ${prefix}X9visuunica
+║  ◈ ${prefix}X9
+║  ◈ ${prefix}So_adm
+║  ◈ ${prefix}Multiprefixo
+║  ◈ ${prefix}Tempocmd (segundos)
+║  ◈ ${prefix}Antiddd-list
+║  ◈ ${prefix}Add_ddd
+║  ◈ ${prefix}Del_ddd
+║  ◈ ${prefix}Legendabv
+║  ◈ ${prefix}Legendasaiu
+║  ◈ ${prefix}Fundobv
+║  ◈ ${prefix}Fundosaiu
+║  ◈ ${prefix}Autorizar (Solicitações)
+║  ◈ ${prefix}Listanegra (Número)
+║  ◈ ${prefix}Tirardalista (Número)
+║  ◈ ${prefix}ListanegraG (Número)
+║  ◈ ${prefix}TirardalistaG (Número)
+║  ◈ ${prefix}Add_prefixo
+║  ◈ ${prefix}Tirar_prefixo
+║  ◈ ${prefix}Banghost
+║  ◈ ${prefix}Mute (@mencionar)
+║  ◈ ${prefix}Desmute (@mencionar)
+║  ◈ ${prefix}Kick [@]
+║  ◈ ${prefix}Ban (mencionar-msg)
+║  ◈ ${prefix}Promover [@] (Ser-admin)
+║  ◈ ${prefix}Rebaixar [@] (Rebaixar-adm)
+║  ◈ ${prefix}Rmphotogp
+║  ◈ ${prefix}Descgp (Texto)
+║  ◈ ${prefix}Nomegp (Nome)
+║  ◈ ${prefix}Totag (Mencionar algo)
+║  ◈ ${prefix}Grupo
+║  ◈ ${prefix}Status
+║  ◈ ${prefix}Antispam
+║  ◈ ${prefix}Anticanal
+║  ◈ ${prefix}Antidelete
+║  ◈ ${prefix}Limpar
+║  ◈ ${prefix}Atividades
+║  ◈ ${prefix}Linkgp
+║  ◈ ${prefix}Revlinkgp
+║  ◈ ${prefix}InfoGrupo
+║  ◈ ${prefix}Blockcmdgp (cmd)
+║  ◈ ${prefix}Unblockcmdgp (cmd)
+║  ◈ ${prefix}Listbcmdgp
+║  ◈ ${prefix}Hidetag (txt-marcação)
+║  ◈ ${prefix}Marcar (@)
+║  ◈ ${prefix}Marcar2 (wa.me)
+║  ◈ ${prefix}Gppv
+║  ◈ ${prefix}Apr(bemvindo daora)
+║  ◈ ${prefix}Digt
+║  ◈ ${prefix}Regraspp
+╚══════════════════════════════╝`;
+};
 ╎
 ┏˚‧ ୨‧₊˚ ⋅𓂃˖˳·˖ ִֶָ ⋆🪷⋆ ִֶָ˖·˳˖𓂃 ִֶָ⋅˚₊‧୧ ‧˚┓
 ┋⋆౨ৎ˚⟡˖ ࣪﹝𝐏𝐄𝐒𝐐𝐔𝐈𝐒𝐀𝐒﹞
